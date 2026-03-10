@@ -6,6 +6,12 @@ Small Go demo project showing secure error handling in a layered application:
 - Services validate input and map repository failures to domain-safe error codes.
 - Repository code keeps low-level SQLite details away from API clients.
 
+## Inspiration
+
+This project is based on the JetBrains GoLand post on secure error handling in Go:
+
+- https://blog.jetbrains.com/go/2026/03/02/secure-go-error-handling-best-practices/
+
 ## Run
 
 ```bash
